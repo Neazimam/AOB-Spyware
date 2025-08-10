@@ -1,0 +1,16 @@
+﻿D:\Visual Studio\1\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(531,5): warning MSB8028: The intermediate directory (x64\Release\) contains files shared from another project (Dll1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  pch.cpp
+D:\Windows Kits\10\Include\10.0.22000.0\um\winver.h(139,13): warning C4551: function call missing argument list
+  dllmain.cpp
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(49,40): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(65,40): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(82,40): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(97,40): warning C4267: 'argument': conversion from 'size_t' to 'DWORD', possible loss of data
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(126,23): warning C4101: 'oldOldProtect': unreferenced local variable
+D:\WriteProcessMemory Hook\Dll1\dllmain.cpp(138,23): warning C4101: 'oldOldProtect': unreferenced local variable
+  Generating code
+  13 of 13 functions (100.0%) were compiled.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Dll1.vcxproj -> D:\WriteProcessMemory Hook\x64\Release\WriteProcessMemory Hook.dll
